@@ -2,6 +2,25 @@
 
 <!-- version list -->
 
+## v0.4.8 (2026-12-05)
+
+### Bug Fixes
+
+- **deps**: Bump the python-minor-patch group across 1 directory with 5 updates
+  ([`c2741f6`](https://github.com/tvallas/mqtt-alerts/commit/c2741f699cb7cb0d02579c19a26199a97ae15245))
+
+### Chores
+
+- **deps**: Bump actions/setup-python from 6 to 7
+  ([`379f1b7`](https://github.com/tvallas/mqtt-alerts/commit/379f1b7cc71bec18ebc9af6a689831b6acfce174))
+
+- **deps**: Bump python-semantic-release/python-semantic-release
+  ([`4ab92a6`](https://github.com/tvallas/mqtt-alerts/commit/4ab92a66c858d42953b90f84d3ab6f536dd43bdc))
+
+- **deps**: Bump python-semantic-release/python-semantic-release
+  ([`c6db76c`](https://github.com/tvallas/mqtt-alerts/commit/c6db76cf8fb67623e6b5b3ca70ca5a8c832ff564))
+
+
 ## v0.4.7 (2026-08-11)
 
 ### Bug Fixes
