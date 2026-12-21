@@ -2,6 +2,19 @@
 
 <!-- version list -->
 
+## v0.4.9 (2026-12-21)
+
+### Bug Fixes
+
+- **deps**: Bump the python-minor-patch group with 2 updates
+  ([`e256e81`](https://github.com/tvallas/mqtt-alerts/commit/e256e81dfe8672f6add86af15dd94af1538275af))
+
+### Chores
+
+- **deps**: Bump python-semantic-release/python-semantic-release
+  ([`6cba6c2`](https://github.com/tvallas/mqtt-alerts/commit/6cba6c2e98e12a58fb0527001429a471b587d24e))
+
+
 ## v0.4.8 (2026-12-05)
 
 ### Bug Fixes
