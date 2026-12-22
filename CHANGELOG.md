@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.4.10 (2026-12-22)
+
+### Bug Fixes
+
+- **deps**: Bump pyyaml
+  ([`7c54e35`](https://github.com/tvallas/mqtt-alerts/commit/7c54e35f735146f2e9fa5e0139812fdc091eeb0e))
+
+
 ## v0.4.9 (2026-12-21)
 
 ### Bug Fixes
