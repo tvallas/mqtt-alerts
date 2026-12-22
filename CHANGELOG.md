@@ -2,6 +2,24 @@
 
 <!-- version list -->
 
+## v0.4.11 (2026-12-22)
+
+### Bug Fixes
+
+- **deps**: Bump python
+  ([`0ffb59d`](https://github.com/tvallas/mqtt-alerts/commit/0ffb59d761ffaf559ca8361530bb2d89b382df31))
+
+### Continuous Integration
+
+- **release**: Skip superseded release runs
+  ([`d2517d9`](https://github.com/tvallas/mqtt-alerts/commit/d2517d977ac55ce104ebbca7478d30e079f74f75))
+
+### Testing
+
+- **docker**: Keep pip security check independent of Python version
+  ([`3d0c808`](https://github.com/tvallas/mqtt-alerts/commit/3d0c808a825ce0d66d6941f9211415327aad886d))
+
+
 ## v0.4.10 (2026-12-22)
 
 ### Bug Fixes
