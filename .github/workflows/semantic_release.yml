@@ -30,8 +30,21 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Check whether this release has been superseded
+        id: current
+        shell: bash
+        run: |
+          git fetch origin master
+          if [[ "$(git rev-parse HEAD)" == "$(git rev-parse FETCH_HEAD)" ]]; then
+            echo "release=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "release=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::Skipping superseded release; a newer master run handles publication."
+          fi
+
       - name: Create release version, changelog, build, and push
         id: release
+        if: steps.current.outputs.release == 'true'
         uses: python-semantic-release/python-semantic-release@v10.7.0
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
